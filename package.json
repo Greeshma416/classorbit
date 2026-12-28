@@ -1,0 +1,9 @@
+{
+  "name": "classorbit-demo",
+  "version": "3.0.0",
+  "private": true,
+  "description": "ClassOrbit student workspace demo",
+  "main": "server.js",
+  "scripts": {"start": "node server.js", "dev": "node server.js"},
+  "engines": {"node": ">=18"}
+}
